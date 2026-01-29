@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixy Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="app">
+        <header>
+            <div class="controls">
+                <select id="monthSelect"></select>
+                <select id="yearSelect"></select>
+            </div>
+        </header>
+
+        <main class="calendar-card">
+            <div id="calendarGrid" class="calendar-grid"></div>
+        </main>
+
+        <section class="chart-card">
+            <h3>สรุปอารมณ์รายเดือน</h3>
+            <canvas id="moodChart"></canvas>
+        </section>
+
+        <div class="mood-input">
+            <p>วันนี้คุณรู้สึกอย่างไร?</p>
+            <div class="btns">
+                <button onclick="saveMood(5)" style="background:#36cfc9"></button>
+                <button onclick="saveMood(4)" style="background:#73d13d"></button>
+                <button onclick="saveMood(3)" style="background:#ffec3d"></button>
+                <button onclick="saveMood(2)" style="background:#ffa940"></button>
+                <button onclick="saveMood(1)" style="background:#ff4d4f"></button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
